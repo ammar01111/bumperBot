@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+
+<robot name='bumperbot' xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <gazebo reference="right_wheel_link">
+        <mu1>100000000000000.0</mu1> <!--friction (μ) in fdir1 direction-->
+        <mu2>100000000000000.0</mu2> <!--friction (μ) perpendicular to fdir1-->
+        <kp>1000000000000.0</kp> <!--spring stiffness (kp) in N/m, High kp makes the contact surface very stiff — the object will hardly "sink" into the ground.-->
+        <kd>10.0</kd> <!--damping coefficient (kd) in Ns/m, Helps suppress oscillations or bounciness caused by high kp-->
+        <minDepth>0.001</minDepth> <!--minimum depth of contact in m, This is the minimum depth at which the contact will be considered valid. If the contact depth is less than this value, the contact will not be processed.-->
+        <maxVel>0.1</maxVel> <!--maximum velocity (maxVel) in m/s, This is the maximum velocity at which the contact will be processed. If the contact velocity exceeds this value, the contact will not be processed.-->
+        <fdir1>1 0 0</fdir1> <!--fdir1 is the direction of friction, This is a vector that defines the direction of friction for the contact. It is typically set to the direction of the wheel's motion.-->
+    </gazebo>
+
+    <gazebo reference="left_wheel_link">
+        <mu1>100000000000000.0</mu1>
+        <mu2>100000000000000.0</mu2>
+        <kp>1000000000000.0</kp>
+        <kd>10.0</kd>
+        <minDepth>0.001</minDepth>
+        <maxVel>0.1</maxVel>
+        <fdir1>1 0 0</fdir1>
+    </gazebo>
+
+    <gazebo reference="caster_front_link">
+        <mu1>0.1</mu1>
+        <mu2>0.1</mu2>
+        <kp>1000000.0</kp>
+        <kd>100.0</kd>
+        <minDepth>0.001</minDepth>
+        <maxVel>0.1</maxVel>
+    </gazebo>
+
+    <gazebo reference="caster_rear_link">
+        <mu1>0.1</mu1>
+        <mu2>0.1</mu2>
+        <kp>1000000.0</kp>
+        <kd>100.0</kd>
+        <minDepth>0.001</minDepth>
+        <maxVel>0.1</maxVel>
+    </gazebo>
+
+    <gazebo>
+        <xacro:if value="$(arg is_ignition)">   <!--humble-->
+            <plugin filename="ign_ros2_control-system" name="ign_ros2_control::IgnitionROS2ControlPlugin">
+                <parameters>$(find bumperbot_controller)/config/bumperbot_controllers.yaml</parameters>
+            </plugin>
+        </xacro:if>
+
+        <xacro:unless value="$(arg is_ignition)"> <!--jazzy-->
+            <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+                <parameters>$(find bumperbot_controller)/config/bumperbot_controllers.yaml </parameters>
+            </plugin>
+        </xacro:unless>
+    </gazebo>
+
+</robot>

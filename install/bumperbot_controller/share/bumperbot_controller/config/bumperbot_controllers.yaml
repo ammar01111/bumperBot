@@ -1,0 +1,21 @@
+# Control Node
+controller_manager:
+  ros__parameters:
+    update_rate: 100.0
+    use_sim_time: true
+
+    # Publisher, dont need to make node 
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+   
+    # Specifing node type for velocity controller
+    simple_velocity_controller:
+      type: velocity_controllers/JointGroupVelocityController
+
+simple_velocity_controller:
+  ros__parameters:
+    joints:
+      - "left_wheel_joint"
+      - "right_wheel_joint"
+
+    

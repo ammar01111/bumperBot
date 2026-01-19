@@ -1,0 +1,61 @@
+[0.024s] Invoking command in '/home/ammr/Desktop/rosWork/bumperbot_ws/build/bumperbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_py_examples:/home/ammr/swarm_ws/install/swarm_robot:/opt/ros/humble /usr/bin/cmake --build /home/ammr/Desktop/rosWork/bumperbot_ws/build/bumperbot_controller -- -j16 -l16
+[0.145s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.238s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[0.238s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.254s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.255s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.261s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.269s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.275s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.293s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.352s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.400s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.400s] -- Added test 'lint_cmake' to check CMake code style
+[0.401s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.401s] -- Added test 'xmllint' to check XML markup files
+[0.402s] -- Configuring done
+[0.408s] -- Generating done
+[0.410s] -- Build files have been written to: /home/ammr/Desktop/rosWork/bumperbot_ws/build/bumperbot_controller
+[0.451s] Built target ament_cmake_python_copy_bumperbot_controller
+[0.598s] running egg_info
+[0.598s] writing bumperbot_controller.egg-info/PKG-INFO
+[0.599s] writing dependency_links to bumperbot_controller.egg-info/dependency_links.txt
+[0.599s] writing top-level names to bumperbot_controller.egg-info/top_level.txt
+[0.600s] reading manifest file 'bumperbot_controller.egg-info/SOURCES.txt'
+[0.600s] writing manifest file 'bumperbot_controller.egg-info/SOURCES.txt'
+[0.618s] Built target ament_cmake_python_build_bumperbot_controller_egg
+[0.628s] Invoked command in '/home/ammr/Desktop/rosWork/bumperbot_ws/build/bumperbot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_py_examples:/home/ammr/swarm_ws/install/swarm_robot:/opt/ros/humble /usr/bin/cmake --build /home/ammr/Desktop/rosWork/bumperbot_ws/build/bumperbot_controller -- -j16 -l16
+[0.635s] Invoking command in '/home/ammr/Desktop/rosWork/bumperbot_ws/build/bumperbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_py_examples:/home/ammr/swarm_ws/install/swarm_robot:/opt/ros/humble /usr/bin/cmake --install /home/ammr/Desktop/rosWork/bumperbot_ws/build/bumperbot_controller
+[0.643s] -- Install configuration: ""
+[0.644s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/pythonpath.sh
+[0.644s] -- Installing: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/pythonpath.dsv
+[0.644s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/local/lib/python3.10/dist-packages/bumperbot_controller-0.0.0-py3.10.egg-info
+[0.644s] -- Installing: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/local/lib/python3.10/dist-packages/bumperbot_controller-0.0.0-py3.10.egg-info/top_level.txt
+[0.644s] -- Installing: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/local/lib/python3.10/dist-packages/bumperbot_controller-0.0.0-py3.10.egg-info/SOURCES.txt
+[0.644s] -- Installing: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/local/lib/python3.10/dist-packages/bumperbot_controller-0.0.0-py3.10.egg-info/dependency_links.txt
+[0.644s] -- Installing: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/local/lib/python3.10/dist-packages/bumperbot_controller-0.0.0-py3.10.egg-info/PKG-INFO
+[0.644s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/local/lib/python3.10/dist-packages/bumperbot_controller
+[0.644s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/local/lib/python3.10/dist-packages/bumperbot_controller/__init__.py
+[0.644s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/local/lib/python3.10/dist-packages/bumperbot_controller/simple_controller.py
+[0.666s] Listing '/home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/local/lib/python3.10/dist-packages/bumperbot_controller'...
+[0.669s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/config
+[0.670s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/config/bumperbot_controllers.yaml
+[0.670s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/launch
+[0.670s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/launch/controller.launch.py
+[0.670s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/lib/bumperbot_controller/simple_controller.py
+[0.670s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/ament_index/resource_index/package_run_dependencies/bumperbot_controller
+[0.670s] -- Installing: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/ament_index/resource_index/parent_prefix_path/bumperbot_controller
+[0.670s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/ament_prefix_path.sh
+[0.671s] -- Installing: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/ament_prefix_path.dsv
+[0.671s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/path.sh
+[0.671s] -- Installing: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/path.dsv
+[0.671s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.bash
+[0.671s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.sh
+[0.671s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.zsh
+[0.671s] -- Installing: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.dsv
+[0.671s] -- Installing: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/package.dsv
+[0.671s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/ament_index/resource_index/packages/bumperbot_controller
+[0.671s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/cmake/bumperbot_controllerConfig.cmake
+[0.671s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/cmake/bumperbot_controllerConfig-version.cmake
+[0.671s] -- Up-to-date: /home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/package.xml
+[0.677s] Invoked command in '/home/ammr/Desktop/rosWork/bumperbot_ws/build/bumperbot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ammr/Desktop/rosWork/bumperbot_ws/install/bumperbot_py_examples:/home/ammr/swarm_ws/install/swarm_robot:/opt/ros/humble /usr/bin/cmake --install /home/ammr/Desktop/rosWork/bumperbot_ws/build/bumperbot_controller
